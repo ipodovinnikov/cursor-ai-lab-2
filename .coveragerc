@@ -1,0 +1,13 @@
+[run]
+branch = False
+omit =
+    app/socket_events.py
+    app/api/support.py
+    app/support/*
+    app/schemas/support_schema.py
+
+[report]
+exclude_lines =
+    pragma: no cover
+    if __name__ == .__main__.:
+    def __repr__

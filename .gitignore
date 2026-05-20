@@ -1,0 +1,11 @@
+.Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+instance/
+.venv/
+venv/
+.env
+*.egg-info/
+dist/
+build/
